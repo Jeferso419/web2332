@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galaxy Pro - Three.js</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* ... tus otros estilos del body ... */
+
+        /* PASO 2: Pega el diseño aquí */
+        .interface {
+            position: absolute;
+            top: 50%;
+            left: 5%;
+            color: white;
+            font-family: sans-serif;
+            pointer-events: none; /* Esto evita que el texto bloquee el mouse */
+            z-index: 100; /* Asegura que esté por encima del canvas 3D */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="interface">
+        <h1>TE QUIERO</h1>
+        <p>para ti</p>
+    </div>
+
+    <script type="importmap"> ... </script>
+    <script type="module" src="main.js"></script>
+
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+            }
+        }
+    </script>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
